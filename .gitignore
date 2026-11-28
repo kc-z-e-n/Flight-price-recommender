@@ -1,0 +1,17 @@
+# data & models
+data/*/**
+!data/**/.gitkeep
+models/**
+!models/.gitkeep
+mlruns/
+mlartifacts/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.env
+.ipynb_checkpoints/
+
+# OS
+.DS_Store

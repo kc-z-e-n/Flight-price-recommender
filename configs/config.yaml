@@ -1,0 +1,12 @@
+project_name: ml-project
+seed: 42
+
+paths:
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  models: models
+
+split:
+  method: time          # time | random | group
+  test_start: null      # e.g. "2026-06-01"

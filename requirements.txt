@@ -1,0 +1,35 @@
+# core
+numpy
+pandas
+pyarrow
+scikit-learn
+lightgbm
+xgboost
+statsmodels
+scipy
+
+# notebooks & viz
+jupyterlab
+matplotlib
+seaborn
+
+# validation, tracking, explainability
+pandera
+mlflow
+optuna
+shap
+
+# storage
+duckdb
+
+# serving (phase 9+)
+fastapi
+uvicorn
+pydantic
+streamlit
+
+# dev
+pytest
+nbstripout
+pyyaml
+python-dotenv
